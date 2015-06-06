@@ -1,7 +1,7 @@
-## Rokko manual
+## Rokko manual (in English)
 
 
-## In Japanese
-## Rokkoマニュアル
+## Rokkoマニュアル (in Japanese)
 
-* Paremetersクラス
+* [Paremetersクラス](wiki/jp/Parametersクラス)
+
