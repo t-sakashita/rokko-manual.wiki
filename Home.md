@@ -3,5 +3,5 @@
 
 ## Rokkoマニュアル (in Japanese)
 
-* [Paremetersクラス](wiki/jp-Parametersクラス)
+* [Paremetersクラス](wiki/jp-ParametersClass)
 
