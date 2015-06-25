@@ -1,5 +1,6 @@
 ## ハミルトニアン生成のためのインプットファイル
 
+例：xyz.dat
 ```
 8 8  # site number, bond number
 
